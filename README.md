@@ -8,6 +8,20 @@ One light theme (warm white, ink black, racing red `#e3141f`). Only the Ignition
 
 **Stack:** React 19 · Vite · TypeScript · Tailwind CSS v4 · Three.js / React Three Fiber · GSAP (ScrollTrigger + ScrollSmoother) · Framer Motion · Lucide
 
+## Screenshots
+
+### Hero
+![Hero section with the 3D helmet, finish picker and price](public/screenshots/hero.png)
+
+### Ignition film
+![Scroll-scrubbed Ignition film showing the helmet with electric arcs](public/screenshots/ignition-film.png)
+
+### Exploded view
+![Helmet separated into labelled parts](public/screenshots/exploded-view.png)
+
+### 2027 collection
+![Closing film section with buttons to explore or configure helmets](public/screenshots/collection-cta.png)
+
 ## Getting started
 
 ### Requirements
